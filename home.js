@@ -1,12 +1,3 @@
-/*
-  home.js = fills index.html with the details saved on admin.html:
-    - hero: tagline + background photo
-    - Visit Us: description, address, hours, phone, WhatsApp, map
-    - Follow Us: TikTok, Facebook and Instagram links (+ the TikTok feed)
-
-  The text already typed in index.html stays as a backup: anything that
-  can't be loaded, or was left empty in the admin, keeps its HTML version.
-*/
 
 // Puts text into an element, but only if there's something to put
 function fillText(id, text) {
