@@ -1,13 +1,3 @@
-/*
-  products.js = fills products.html from Supabase:
-    - the heading + description above the products
-    - the hero background photo (if one was uploaded)
-    - one section per category, each with its own grid of product cards
-
-  Everything here is managed on admin.html. Empty categories are skipped,
-  and products without a category go into an "Other" section at the end.
-*/
-
 const catalog = document.getElementById("catalog");
 const categoryChips = document.getElementById("category-chips");
 
